@@ -8,162 +8,349 @@
 <meta name="description" content="Learn Quran, Tajweed, Arabic and Islamic Studies with Mohamed Refaei.">
 <style>
 :root {
-  --green:#092d25;
-  --green2:#104638;
-  --gold:#d5b36a;
-  --cream:#f8f6ef;
-  --white:#ffffff;
-  --text:#24352f;
+  --green: #102f27;
+  --gold: #c9a45c;
+  --cream: #f8f6ef;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--text);line-height:1.7}
-header{background:var(--green);color:white;padding:18px 7%;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
-.logo{font-size:21px;font-weight:bold;letter-spacing:1px;color:var(--gold)}
-.logo small{display:block;font-size:10px;color:#fff;letter-spacing:2px}
-nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-family:Arial,sans-serif;font-size:13px}
-nav a:hover{color:var(--gold)}
-.lang{background:var(--gold);color:var(--green);border:0;padding:9px 15px;border-radius:4px;font-weight:bold;cursor:pointer}
-.hero{background:linear-gradient(110deg,rgba(5,35,27,.98),rgba(9,45,37,.88));color:white;padding:100px 8%;min-height:490px;display:flex;align-items:center}
-.hero-content{max-width:750px}
-.eyebrow{color:var(--gold);letter-spacing:3px;font:12px Arial,sans-serif;text-transform:uppercase;margin-bottom:20px}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.15;margin-bottom:22px;font-weight:normal}
-h1 span{color:var(--gold)}
-.hero p{font:16px/1.9 Arial,sans-serif;color:#e1e9e4;max-width:620px;margin-bottom:30px}
-.btn{display:inline-block;background:var(--gold);color:var(--green);padding:13px 25px;text-decoration:none;font:bold 13px Arial,sans-serif;border-radius:3px;margin:5px 8px 5px 0}
-.btn-outline{border:1px solid var(--gold);color:var(--gold);background:transparent}
-section{padding:75px 8%}
-.section-head{text-align:center;max-width:700px;margin:0 auto 40px}
-.section-head .eyebrow{color:#9a7736}
-h2{font-size:36px;color:var(--green);font-weight:normal;margin-bottom:12px}
-.section-head p{font:14px/1.8 Arial,sans-serif;color:#68736d}
-.about{background:white}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center;max-width:1100px;margin:auto}
-.about-panel{background:var(--green);color:white;padding:40px;border-left:5px solid var(--gold)}
-.about-panel h3{font-size:27px;color:var(--gold);margin-bottom:15px}
-.about-panel p,.about-copy p{font:15px/2 Arial,sans-serif}
-.about-copy h2{margin-bottom:18px}
-.about-copy p{color:#5d6963}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1100px;margin:auto}
-.card{background:white;padding:30px 25px;border-bottom:3px solid var(--gold);box-shadow:0 8px 30px #092d2510}
-.card .number{color:#b18b45;font-size:13px;letter-spacing:2px}
-.card h3{color:var(--green);font-size:23px;margin:12px 0}
-.card p{font:14px/1.8 Arial,sans-serif;color:#68736d}
-.card a{display:inline-block;margin-top:18px;color:#997638;text-decoration:none;font:bold 12px Arial,sans-serif}
-.academy{background:var(--green);color:white}
-.academy h2{color:white}
-.academy .section-head p{color:#d1ded7}
-.academy .card{background:#123c31;color:white;border-color:var(--gold)}
-.academy .card h3{color:var(--gold)}
-.academy .card p{color:#d1ded7}
-.library{background:#f1eee5}
-.cta{text-align:center;background:#e9e3d4}
-.cta p{font:15px/1.8 Arial,sans-serif;margin:12px auto 22px;max-width:650px}
-footer{background:#061f19;color:#d7dfd9;text-align:center;padding:35px 8%;font:12px/2 Arial,sans-serif}
-footer strong{color:var(--gold);font-size:17px}
-[dir="rtl"]{text-align:right}
-[dir="rtl"] nav{flex-direction:row-reverse}
-[dir="rtl"] .about-panel{border-left:0;border-right:5px solid var(--gold)}
-@media(max-width:750px){
- header{justify-content:center;text-align:center}
- nav{justify-content:center;gap:13px}
- .hero{padding:75px 7%;min-height:420px}
- .about-grid,.cards{grid-template-columns:1fr}
- section{padding:55px 7%}
- h2{font-size:30px}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  color: #24332d;
+  background: var(--cream);
+  line-height: 1.7;
+}
+header {
+  background: var(--green);
+  color: white;
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.logo { font-size: 23px; font-weight: bold; }
+.logo span, footer span { color: var(--gold); }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 9px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+nav a:hover { color: var(--gold); }
+.hero {
+  background: linear-gradient(120deg, #102f27, #1d5140);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+.hero h1 {
+  font-size: clamp(34px, 6vw, 60px);
+  line-height: 1.2;
+  max-width: 850px;
+  margin: 0 auto 20px;
+}
+.hero p {
+  font-size: 19px;
+  color: #e5e1d5;
+  max-width: 650px;
+  margin: 0 auto 30px;
+}
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: #172b23;
+  text-decoration: none;
+  padding: 14px 25px;
+  border-radius: 6px;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  margin: 7px;
+  transition: 0.2s;
+}
+.btn:hover { transform: translateY(-3px); }
+.whatsapp-btn {
+  background: #20a85a;
+  color: white;
+  font-size: 16px;
+  padding: 16px 28px;
+}
+.whatsapp-btn:hover { background: #168b49; }
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+}
+section {
+  padding: 70px 8%;
+  text-align: center;
+}
+.section-title {
+  font-size: 36px;
+  color: var(--green);
+  margin: 0 0 12px;
+}
+.subtitle {
+  color: #777;
+  max-width: 700px;
+  margin: 0 auto 35px;
+}
+.about {
+  max-width: 850px;
+  margin: auto;
+  font-size: 18px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  margin-top: 35px;
+  text-align: left;
+}
+.card {
+  background: white;
+  padding: 28px;
+  border-radius: 8px;
+  border-bottom: 4px solid var(--gold);
+  box-shadow: 0 5px 20px #102f2710;
+}
+.card h3 {
+  color: var(--green);
+  font-size: 22px;
+  margin-top: 0;
+}
+.card p { color: #666; }
+.card a {
+  color: #96712e;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  text-decoration: none;
+}
+.dark { background: #eae8df; }
+.cta {
+  background: var(--green);
+  color: white;
+}
+.cta h2 {
+  font-size: 34px;
+  color: white;
+}
+.cta p { color: #e1e5df; }
+footer {
+  background: #0a211b;
+  color: #ddd;
+  text-align: center;
+  padding: 30px 15px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+#arabic { display: none; }
+.floating-whatsapp {
+  position: fixed;
+  bottom: 22px;
+  right: 20px;
+  z-index: 1000;
+  background: #20a85a;
+  color: white;
+  text-decoration: none;
+  padding: 13px 19px;
+  border-radius: 50px;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  box-shadow: 0 4px 15px #0003;
+}
+@media (max-width: 600px) {
+  header { justify-content: center; text-align: center; }
+  nav a { margin: 5px; font-size: 12px; }
+  .hero { padding: 75px 18px; }
+  section { padding: 55px 6%; }
+  .floating-whatsapp { right: 12px; bottom: 15px; }
 }
 </style>
 </head>
+
 <body>
+
 <header>
- <div class="logo">MOHAMED REFAEI<small>ISLAMIC KNOWLEDGE & EDUCATION</small></div>
- <nav>
-  <a href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
-  <a href="#about" data-en="About" data-ar="من نحن">About</a>
-  <a href="#academy" data-en="Academy" data-ar="الأكاديمية">Academy</a>
-  <a href="#library" data-en="Library" data-ar="المكتبة">Library</a>
-  <a href="#contact" data-en="Contact" data-ar="تواصل معنا">Contact</a>
-  <button class="lang" onclick="toggleLanguage()">العربية</button>
- </nav>
+  <div class="logo">MOHAMED <span>REFAEI</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#academy">Academy</a>
+    <a href="#library">Library</a>
+    <a href="#contact">Contact</a>
+    <a href="#" onclick="toggleLanguage(); return false;">العربية</a>
+  </nav>
 </header>
 
-<main>
+<div id="english">
+
 <section class="hero" id="home">
- <div class="hero-content">
-  <div class="eyebrow" data-en="A Journey of Knowledge and Faith" data-ar="رحلة العلم والإيمان">A Journey of Knowledge and Faith</div>
-  <h1 data-en="Discover the Beauty of <span>Islamic Knowledge</span>" data-ar="اكتشف جمال <span>العلم الإسلامي</span>">Discover the Beauty of <span>Islamic Knowledge</span></h1>
-  <p data-en="Learn the Quran, master Tajweed, explore Arabic, and deepen your understanding of Islam through structured and meaningful education." data-ar="تعلم القرآن الكريم وأتقن التجويد واكتشف اللغة العربية وتعمق في فهم الإسلام من خلال تعليم منظم وهادف.">Learn the Quran, master Tajweed, explore Arabic, and deepen your understanding of Islam through structured and meaningful education.</p>
-  <a class="btn" href="#academy" data-en="EXPLORE THE ACADEMY" data-ar="اكتشف الأكاديمية">EXPLORE THE ACADEMY</a>
-  <a class="btn btn-outline" href="#library" data-en="VISIT THE LIBRARY" data-ar="زيارة المكتبة">VISIT THE LIBRARY</a>
- </div>
+  <h1>A Journey of Knowledge and Faith</h1>
+  <p>Discover the beauty of the Quran, Arabic language, and Islamic knowledge through authentic learning and meaningful education.</p>
+  <a class="btn" href="#academy">Explore the Academy</a>
+  <a class="btn whatsapp-btn" href="https://wa.me/201111941145?text=Hello%2C%20I%20would%20like%20to%20book%20a%20lesson." target="_blank" rel="noopener">
+    WhatsApp – Book a Lesson
+  </a>
+  <a class="btn btn-outline" href="#library">Explore the Library</a>
 </section>
 
-<section class="about" id="about">
- <div class="about-grid">
-  <div class="about-panel">
-   <h3 data-en="Knowledge with Purpose" data-ar="علم له غاية">Knowledge with Purpose</h3>
-   <p data-en="Our mission is to make authentic Islamic knowledge accessible through clear lessons, thoughtful study, and a lifelong connection with the Quran." data-ar="رسالتنا تقديم العلم الإسلامي الأصيل من خلال دروس واضحة ودراسة هادفة وصلة دائمة بالقرآن الكريم.">Our mission is to make authentic Islamic knowledge accessible through clear lessons, thoughtful study, and a lifelong connection with the Quran.</p>
+<section id="about">
+  <h2 class="section-title">About Mohamed Refaei</h2>
+  <p class="subtitle">Islamic Knowledge & Education</p>
+  <div class="about">
+    <p>Welcome! I am Mohamed Refaei, an Imam, Khatib, and Quran and Arabic teacher.</p>
+    <p>My mission is to make authentic Islamic knowledge accessible to students around the world through clear explanations, structured courses, and a love of learning.</p>
   </div>
-  <div class="about-copy">
-   <div class="eyebrow" data-en="Welcome" data-ar="مرحبًا بكم">Welcome</div>
-   <h2 data-en="Learn, Understand, and Grow" data-ar="تعلم وافهم وارتقِ">Learn, Understand, and Grow</h2>
-   <p data-en="Welcome to the educational platform of Mohamed Refaei. A place dedicated to Quran education, Arabic language, Tajweed, and Islamic studies for learners around the world." data-ar="مرحبًا بكم في المنصة التعليمية لمحمد رفـاعي، مساحة مخصصة لتعليم القرآن واللغة العربية والتجويد والدراسات الإسلامية للمتعلمين حول العالم.">Welcome to the educational platform of Mohamed Refaei. A place dedicated to Quran education, Arabic language, Tajweed, and Islamic studies for learners around the world.</p>
+</section>
+
+<section class="dark" id="academy">
+  <h2 class="section-title">Islamic Online Academy</h2>
+  <p class="subtitle">Learn at your own pace through organized educational programs.</p>
+  <div class="cards">
+    <div class="card">
+      <h3>Quran & Tajweed</h3>
+      <p>Learn to read the Holy Quran correctly, improve your recitation, and study the rules of Tajweed.</p>
+      <a href="#contact">Discover Courses →</a>
+    </div>
+    <div class="card">
+      <h3>Arabic Language</h3>
+      <p>Build your Arabic skills step by step, from reading and vocabulary to understanding and speaking.</p>
+      <a href="#contact">Discover Courses →</a>
+    </div>
+    <div class="card">
+      <h3>Islamic Studies</h3>
+      <p>Explore Aqeedah, Seerah, Hadith, Fiqh, and Islamic manners through structured lessons.</p>
+      <a href="#contact">Discover Courses →</a>
+    </div>
   </div>
- </div>
 </section>
 
-<section class="academy" id="academy">
- <div class="section-head">
-  <div class="eyebrow" data-en="The Online Academy" data-ar="الأكاديمية الإلكترونية">The Online Academy</div>
-  <h2 data-en="Learn with a Clear Path" data-ar="تعلم وفق منهج واضح">Learn with a Clear Path</h2>
-  <p data-en="Structured learning journeys designed to help you progress step by step." data-ar="مسارات تعليمية منظمة تساعدك على التقدم خطوة بعد خطوة.">Structured learning journeys designed to help you progress step by step.</p>
- </div>
- <div class="cards">
-  <div class="card"><div class="number">01</div><h3 data-en="Quran & Tajweed" data-ar="القرآن والتجويد">Quran & Tajweed</h3><p data-en="Learn to read the Quran correctly and improve your recitation with Tajweed." data-ar="تعلم قراءة القرآن قراءة صحيحة وحسن تلاوتك بأحكام التجويد.">Learn to read the Quran correctly and improve your recitation with Tajweed.</p></div>
-  <div class="card"><div class="number">02</div><h3 data-en="Arabic Language" data-ar="اللغة العربية">Arabic Language</h3><p data-en="Build your Arabic skills, from the alphabet to reading, speaking, and understanding." data-ar="طور مهاراتك في العربية من الحروف إلى القراءة والمحادثة والفهم.">Build your Arabic skills, from the alphabet to reading, speaking, and understanding.</p></div>
-  <div class="card"><div class="number">03</div><h3 data-en="Islamic Studies" data-ar="الدراسات الإسلامية">Islamic Studies</h3><p data-en="Explore Aqeedah, Seerah, Hadith, Tafsir, and Islamic manners." data-ar="تعرف على العقيدة والسيرة والحديث والتفسير والآداب الإسلامية.">Explore Aqeedah, Seerah, Hadith, Tafsir, and Islamic manners.</p></div>
- </div>
-</section>
-
-<section class="library" id="library">
- <div class="section-head">
-  <div class="eyebrow" data-en="Knowledge Resources" data-ar="مصادر المعرفة">Knowledge Resources</div>
-  <h2 data-en="The Islamic Library" data-ar="المكتبة الإسلامية">The Islamic Library</h2>
-  <p data-en="A growing collection of educational resources for students and seekers of knowledge." data-ar="مجموعة متنامية من المصادر التعليمية للطلاب وطلاب العلم.">A growing collection of educational resources for students and seekers of knowledge.</p>
- </div>
- <div class="cards">
-  <div class="card"><div class="number">BOOKS</div><h3 data-en="Books & Articles" data-ar="الكتب والمقالات">Books & Articles</h3><p data-en="Useful reading materials and educational articles." data-ar="مواد قرائية نافعة ومقالات تعليمية.">Useful reading materials and educational articles.</p></div>
-  <div class="card"><div class="number">QURAN</div><h3 data-en="Quran Studies" data-ar="علوم القرآن">Quran Studies</h3><p data-en="Resources about Quran recitation, meanings, and reflection." data-ar="مصادر عن تلاوة القرآن ومعانيه وتدبره.">Resources about Quran recitation, meanings, and reflection.</p></div>
-  <div class="card"><div class="number">LECTURES</div><h3 data-en="Khutbahs & Lessons" data-ar="الخطب والدروس">Khutbahs & Lessons</h3><p data-en="Lessons, lectures, and Friday sermon resources." data-ar="دروس ومحاضرات ومواد للخطب والدروس.">Lessons, lectures, and Friday sermon resources.</p></div>
- </div>
+<section id="library">
+  <h2 class="section-title">Knowledge Library</h2>
+  <p class="subtitle">A growing collection of educational resources for students and seekers of knowledge.</p>
+  <div class="cards">
+    <div class="card">
+      <h3>Islamic Books</h3>
+      <p>Useful books and reading resources in Islamic studies.</p>
+    </div>
+    <div class="card">
+      <h3>Friday Sermons</h3>
+      <p>Khutbah topics, reminders, and beneficial lessons.</p>
+    </div>
+    <div class="card">
+      <h3>Articles & Research</h3>
+      <p>Reflections and educational writings on Islamic knowledge.</p>
+    </div>
+    <div class="card">
+      <h3>Quran Reflections</h3>
+      <p>Learn meanings and lessons from the Book of Allah.</p>
+    </div>
+  </div>
 </section>
 
 <section class="cta" id="contact">
- <div class="eyebrow" data-en="Start Your Journey" data-ar="ابدأ رحلتك">Start Your Journey</div>
- <h2 data-en="Seeking Knowledge Starts Here" data-ar="رحلتك في طلب العلم تبدأ هنا">Seeking Knowledge Starts Here</h2>
- <p data-en="Join us in learning the Quran, Arabic, and Islamic knowledge with purpose and consistency." data-ar="انضم إلينا في تعلم القرآن والعربية والعلوم الإسلامية بعزيمة واستمرار.">Join us in learning the Quran, Arabic, and Islamic knowledge with purpose and consistency.</p>
- <a class="btn" href="mailto:contact@mohamedrefaei.com" data-en="CONTACT US" data-ar="تواصل معنا">CONTACT US</a>
+  <h2>Begin Your Journey of Learning</h2>
+  <p>Take the next step in learning Quran, Arabic, and Islamic knowledge.</p>
+  <a class="btn" href="https://islamson.com">Visit IslamSon Academy</a>
+  <a class="btn whatsapp-btn" href="https://wa.me/201111941145?text=Hello%2C%20I%20would%20like%20to%20contact%20Sheikh%20Mohamed%20Refaei." target="_blank" rel="noopener">
+    Contact on WhatsApp
+  </a>
 </section>
-</main>
+
+</div>
+
+<div id="arabic" dir="rtl">
+
+<section class="hero">
+  <h1>رحلة في العلم والإيمان</h1>
+  <p>اكتشف جمال القرآن الكريم واللغة العربية والعلوم الإسلامية من خلال تعلم أصيل وتعليم هادف.</p>
+  <a class="btn" href="#academy">اكتشف الأكاديمية</a>
+  <a class="btn whatsapp-btn" href="https://wa.me/201111941145?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D8%AF%D8%B1%D8%B3." target="_blank" rel="noopener">
+    احجز درسًا عبر واتساب
+  </a>
+  <a class="btn btn-outline" href="#library">اكتشف المكتبة</a>
+</section>
+
+<section>
+  <h2 class="section-title">عن محمد الرفاعي</h2>
+  <p class="about">مرحبًا بكم. أنا محمد الرفاعي، إمام وخطيب ومعلم للقرآن الكريم واللغة العربية. رسالتي نشر العلم الشرعي الصحيح وتيسير تعلمه للطلاب حول العالم.</p>
+</section>
+
+<section class="dark">
+  <h2 class="section-title">الأكاديمية الإسلامية</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>القرآن والتجويد</h3>
+      <p>تعلم قراءة القرآن الكريم قراءة صحيحة ودراسة أحكام التجويد.</p>
+    </div>
+    <div class="card">
+      <h3>اللغة العربية</h3>
+      <p>تعلم اللغة العربية خطوة بخطوة.</p>
+    </div>
+    <div class="card">
+      <h3>الدراسات الإسلامية</h3>
+      <p>دراسة العقيدة والسيرة والحديث والفقه والآداب الإسلامية.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">المكتبة العلمية</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>الكتب الإسلامية</h3>
+      <p>مصادر وكتب نافعة في العلوم الإسلامية.</p>
+    </div>
+    <div class="card">
+      <h3>الخطب والدروس</h3>
+      <p>موضوعات ومواعظ ودروس نافعة.</p>
+    </div>
+    <div class="card">
+      <h3>المقالات والبحوث</h3>
+      <p>كتابات علمية وتربوية.</p>
+    </div>
+    <div class="card">
+      <h3>تدبر القرآن</h3>
+      <p>تعلم المعاني والدروس المستفادة من كتاب الله.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>ابدأ رحلتك في طلب العلم</h2>
+  <p>خطوتك القادمة في تعلم القرآن والعربية والعلوم الإسلامية.</p>
+  <a class="btn" href="https://islamson.com">زيارة أكاديمية إسلام سون</a>
+  <a class="btn whatsapp-btn" href="https://wa.me/201111941145?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE." target="_blank" rel="noopener">
+    تواصل مع الشيخ عبر واتساب
+  </a>
+</section>
+
+</div>
+
+<a class="floating-whatsapp" href="https://wa.me/201111941145?text=Hello%2C%20I%20would%20like%20to%20book%20a%20lesson." target="_blank" rel="noopener">
+  WhatsApp ✆
+</a>
 
 <footer>
- <strong>MOHAMED REFAEI</strong>
- <p>Islamic Knowledge & Education</p>
- <p>© 2026 Mohamed Refaei. All Rights Reserved.</p>
+  <p>MOHAMED <span>REFAEI</span> | Islamic Knowledge & Education</p>
+  <p>© 2026 All Rights Reserved.</p>
 </footer>
 
 <script>
-let arabic=false;
-function toggleLanguage(){
- arabic=!arabic;
- document.documentElement.lang=arabic?'ar':'en';
- document.documentElement.dir=arabic?'rtl':'ltr';
- document.querySelectorAll('[data-en]').forEach(el=>{
-  el.innerHTML=arabic?el.dataset.ar:el.dataset.en;
- });
- document.querySelector('.lang').textContent=arabic?'English':'العربية';
+function toggleLanguage() {
+  let en = document.getElementById('english');
+  let ar = document.getElementById('arabic');
+  let isArabic = ar.style.display === 'block';
+
+  ar.style.display = isArabic ? 'none' : 'block';
+  en.style.display = isArabic ? 'block' : 'none';
+  document.documentElement.lang = isArabic ? 'en' : 'ar';
 }
 </script>
+
 </body>
 </html>
